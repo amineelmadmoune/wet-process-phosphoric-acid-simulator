@@ -180,40 +180,16 @@ These are kept visible by the model and discussed in detail in the report and do
 - [`docs/ASSUMPTIONS_AND_LIMITATIONS.md`](docs/ASSUMPTIONS_AND_LIMITATIONS.md) – full assumption register and limitations, including what would be needed for a plant-grade model.
 
 
-Collaboration and Future Development
+## Author
 
-Contributions, technical feedback, and scientific collaboration are welcome.
+**Mohamed Amine EL MADMOUNE**
 
-Areas of potential development include:
+Chemical Engineering | Process Modelling | Data Science
 
-Advanced thermodynamic and electrolyte models.
+Interested in chemical engineering, scientific computing,
+machine learning, and industrial process optimization.
 
-More detailed reaction and crystallization kinetics.
+**Connect with me:**
 
-Improved gypsum filtration and washing models.
-
-Process optimization and sensitivity analysis.
-
-Industrial data integration and model validation.
-
-Integration with process simulation and scientific computing tools.
-
-Chemical engineers, process engineers, researchers, and Python developers interested in process modelling and optimization are particularly welcome.
-
-Feel free to contribute through GitHub Issues, Discussions, or Pull Requests.
-
-Author
-
-Mohamed Amine EL MADMOUNE
-
-Chemical Engineering | Analytical Sciences | Chemometrics | Process Modelling | Data Science
-
-Interested in the intersection of chemical engineering, scientific computing, machine learning, and industrial process optimization.
-
-Connect with me:
-
-LinkedIn – Mohamed Amine EL MADMOUNE
-
-GitHub – aminezs77
-
-Building transparent, reproducible, and collaborative tools for chemical process engineering.
+- [LinkedIn](YOUR_CONFIRMED_LINKEDIN_URL)
+- [GitHub](https://github.com/aminezs77)
