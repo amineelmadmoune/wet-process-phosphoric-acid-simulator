@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "name": "Reference case: MaximaLabs 1,500 t/d P2O5 DH line",
+  "description": "Calibration/reference case reconstructed from public MaximaLabs documentation. Feed temperatures, wash-water flow, cake liquor ratio and filtrate density are documented assumptions because the public reference omits them.",
+  "feeds": [
+    {
+      "name": "Phosphate rock",
+      "kind": "rock",
+      "total_kg_per_h": 201250.0,
+      "temperature_c": 25.0,
+      "pressure_bar": 1.01325,
+      "phase": "solid",
+      "cp_kj_kg_k": 0.9,
+      "components": [
+        {
+          "component": "fluorapatite",
+          "wt_percent": 78.0,
+          "liquid_fraction": null,
+          "note": ""
+        },
+        {
+          "component": "calcite",
+          "wt_percent": 13.0,
+          "liquid_fraction": null,
+          "note": ""
+        },
+        {
+          "component": "silica",
+          "wt_percent": 9.0,
+          "liquid_fraction": null,
+          "note": ""
+        }
+      ],
+      "enabled": true,
+      "note": "4,830 t/d; 78/13/9 wt% fluorapatite/calcite/silica."
+    },
+    {
+      "name": "Sulfuric acid (98 wt%)",
+      "kind": "sulfuric_acid",
+      "total_kg_per_h": 178571.41666666666,
+      "temperature_c": 25.0,
+      "pressure_bar": 1.01325,
+      "phase": "liquid",
+      "cp_kj_kg_k": 1.4,
+      "components": [
+        {
+          "component": "h2so4",
+          "wt_percent": 98.0,
+          "liquid_fraction": null,
+          "note": ""
+        },
+        {
+          "component": "water",
+          "wt_percent": 2.0,
+          "liquid_fraction": null,
+          "note": ""
+        }
+      ],
+      "enabled": true,
+      "note": "Flow is rescaled by the target 2.5% sulfate-excess mode; this is the initial estimate."
+    },
+    {
+      "name": "Wash water",
+      "kind": "wash_water",
+      "total_kg_per_h": 333333.3333333333,
+      "temperature_c": 25.0,
+      "pressure_bar": 1.01325,
+      "phase": "liquid",
+      "cp_kj_kg_k": 4.18,
+      "components": [
+        {
+          "component": "water",
+          "wt_percent": 100.0,
+          "liquid_fraction": null,
+          "note": ""
+        }
+      ],
+      "enabled": true,
+      "note": "Flow is solved to meet the 1.9% feed-basis water-soluble P2O5 loss; this is a scaling/initial value."
+    }
+  ],
+  "conditions": {
+    "reactor_temperature_c": 75.0,
+    "flash_temperature_c": 75.0,
+    "flash_pressure_bar": 0.385,
+    "flash_temperature_mode": "temperature",
+    "attack_efficiency": 0.99,
+    "calcite_conversion": 1.0,
+    "cocrystallized_p2o5_fraction_of_attacked": 0.03,
+    "fluorine_to_gas": 0.07,
+    "fluorine_to_cake": 0.43,
+    "sif4_fraction_of_gas_fluorine": 1.0,
+    "sulfate_excess_fraction": 0.025,
+    "acid_flow_mode": "target_sulfate_excess",
+    "residence_time_h": 6.0,
+    "slurry_solids_target_wt_fraction": 0.48,
+    "slurry_density_kg_m3": null,
+    "cake_liquor_ratio_kg_per_kg": 0.4,
+    "wash_stages": 3,
+    "wash_stage_efficiency": 1.0,
+    "wash_mode": "target_soluble_loss",
+    "target_soluble_p2o5_loss_fraction": 0.019
+  },
+  "energy": {
+    "h3po4_solution_heat_kj_per_kg": 143.0,
+    "h2so4_dilution_heat_kj_per_kg": -22.7,
+    "heat_loss_kw": 0.0,
+    "latent_heat_override_kj_per_kg": null,
+    "extra_heat_kw": 0.0,
+    "slurry_cp_kj_kg_k": 2.8,
+    "notes": "Solution/dilution heats are lumped 298.15 K NBS-1982-type values consistent with the reference (3.5 MW H3PO4, -1.1 MW H2SO4); replace with plant data when available."
+  },
+  "filter": {
+    "enabled": true,
+    "filter_type": "tilting_pan",
+    "specific_resistance_m_per_kg": 144000000.0,
+    "medium_resistance_per_m": 1000000000.0,
+    "pressure_drop_pa": 49102.7,
+    "cycle_s": 180.0,
+    "form_fraction": 0.1,
+    "wash_fraction": 0.45,
+    "dry_fraction": 0.45,
+    "filtrate_density_kg_m3": 1320.0,
+    "filtrate_viscosity_pa_s": 0.00395,
+    "wash_viscosity_pa_s": null
+  },
+  "impurity_distribution": {},
+  "custom_components": []
+}

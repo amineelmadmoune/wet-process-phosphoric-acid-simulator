@@ -1,0 +1,26 @@
+item,value,units,note
+dry solids,325368.21747014736,kg/h,gypsum + unreacted solids + CaF2 + co-cryst. P2O5
+dry gypsum (CaSO4.2H2O),298868.79991095787,kg/h,
+bulk filtrate (product acid),217570.7436832587,kg/h,reactor liquor minus retained cake liquor
+retained cake liquor L,130147.28698805894,kg/h,"r x dry solids; empirical retention, independent of Ruth sizing"
+cake liquor ratio r,0.4,kg/kg dry solids,user input
+final wet cake,455515.5044582063,kg/h,
+final cake moisture (liquor mass fraction),28.571428571428573,wt%,
+P2O5 in final cake,3890.3206410127827,kg P2O5/h,unattacked + co-cryst. + water-soluble + other P solids
+P2O5 in final cake (dry basis),1.1956670726051235,wt% of dry solids,
+P2O5 in final cake (wet basis),0.8540479090036596,wt% of wet cake,
+filter type,tilting_pan,,Ruth constant-pressure sizing
+specific cake resistance alpha,144000000.0,m/kg,user input
+medium resistance Rm,1000000000.0,1/m,user input
+pressure drop,49102.7,Pa,user input
+filtrate viscosity,0.00395,Pa.s,user input
+filtrate density,1320.0,kg/m3,assumed input; guide does not publish it
+cycle time,180.0,s,
+formation time,18.0,s,cycle x formation fraction
+c_s (dry solids per filtrate volume),1974.0064302296262,kg/m3,based on bulk filtrate flow
+Ruth a coefficient,11433.331135707524,s/m2,mu*alpha*c_s/(2*dP)
+Ruth b coefficient,80.44364159201022,s/m,mu*Rm/dP
+v (filtrate volume per area during formation),0.03631571315580328,m3/m2,
+filter area,226.93526665030714,m2,dry-solids/cycle basis; equals filtrate-volume basis by construction
+P2O5 flux,6.597579078317233,t P2O5/(m2 d),product P2O5 / area
+filtrate flux,0.7263142631160656,m3/(m2 h),bulk filtrate volume / area

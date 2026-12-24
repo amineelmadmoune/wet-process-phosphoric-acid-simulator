@@ -1,0 +1,15 @@
+check,value,limit,unit,status,note
+Overall mass balance error,3.4924596548080444e-10,0.07258787526607641,kg/h,PASS,External feeds vs product acid + gypsum cake + off-gas.
+"Unit mass balance: Attack, digestion & flash cooler",3.4924596548080444e-10,0.07258787526607641,kg/h,PASS,"reactor_slurry, offgas"
+Unit mass balance: Filtration,0.0,0.0673086248141465,kg/h,PASS,"product_acid, cake_to_wash"
+Unit mass balance: Countercurrent washing,1.1641532182693481e-10,0.08020782349464171,kg/h,PASS,"wash_recycle, gypsum_cake"
+Max component-balance residual,3.951390681322664e-08,0.0001,kmol/h,PASS,0 component(s) outside numerical tolerance (limit 0.1 mol/h; relative ~1e-10 of plant flows).
+Max elemental-balance residual,5.712354322895408e-08,0.0001,kmol atoms/h,PASS,Only meaningful when all feed/product components have formulas; limit 0.1 mol atoms/h.
+P2O5 accounting closure (product + losses - feed),-4.75527485832572e-07,0.06627462761583869,kg P2O5/h,PASS,Unattacked + co-crystallized + water-soluble + other cake P vs product acid.
+Fluorine elemental closure,-1.1513066056068055e-09,0.000311274478101227,kmol F/h,PASS,F feed = F in acid + final cake + off-gas.
+Impurity / inert component closure,0.0,0.0001,kg/h,PASS,"All non-reactive components are tracked to product acid, cake or off-gas."
+Energy balance residual,0.0,0.0001,kW,PASS,Status: closed.
+Wash flow targeting residual,-3.6950723369955085e-08,0.01,kg P2O5/h,PASS,Brent solve on water-soluble P2O5 loss target.
+Wash recycle fixed-point residual,6.671841785446184e-12,1e-07,(-),PASS,Scaled maximum recycle mole-flow residual.
+Water balance error,7.118214853107929e-07,0.01,kg/h,PASS,External water in - reaction water consumed vs water in products + flash vapour.
+Ruth equation residual (t(v) - t_formation),0.0,1e-06,s,PASS,Substituting the solved v back into the Ruth equation.

@@ -1,0 +1,4 @@
+level,source,message
+info,filtration,"Specific cake resistance alpha and medium resistance Rm are user inputs, not predictions from crystal size."
+info,filtration,c_s is dry solids per volume of bulk filtrate (the filtrate flow used for product acid).
+info,filtration,Area from solids balance = 226.94 m2; area from filtrate volume = 226.94 m2; mean reported.

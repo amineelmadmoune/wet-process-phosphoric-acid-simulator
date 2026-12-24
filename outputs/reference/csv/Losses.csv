@@ -1,0 +1,13 @@
+item,kg_h,t_d,pct_of_feed,note
+P2O5 feed (from elements/formulas),66274.62761583869,1590.5910627801286,100.0,
+P2O5 in fluorapatite feed,66274.62761583869,1590.5910627801286,100.0,1.5 mol P2O5 per mol Ca5(PO4)3F
+Unattacked P2O5 loss,662.7462761583894,15.905910627801346,1.0000000000000038,apatite P2O5 not reacted (1 - X)
+Co-crystallized P2O5 loss,1968.356440190409,47.24055456456981,2.97,3.000% of attacked P2O5 (reference 3.0% basis)
+Water-soluble P2O5 loss (cake liquor),1259.2179246639844,30.221230191935625,1.899999999944246,"H3PO4 left in final wash cake liquor, expressed as P2O5"
+Other P-bearing solids in cake,0.0,0.0,0.0,zero for standard fluorapatite/calcite/silica feed
+Total P2O5 loss,3890.3206410127827,93.36769538430678,5.869999999944249,sum of the independently calculated losses
+Recovered P2O5 in filter acid,62384.30697435037,1497.2233673844091,94.12999999933822,product P2O5 / feed P2O5
+Conservation residual (product + losses - feed),-4.75527485832572e-07,-1.1412659659981728e-08,-7.175106114348468e-10,computed independently; not forced to zero
+P2O5 in final cake (all forms),3890.3206410127827,93.36769538430678,5.869999999944249,unattacked + co-cryst. + water-soluble + other
+P2O5 concentration in wet final cake,,,0.8540479090036596,wt% (not % of feed)
+P2O5 concentration in dry final cake,,,1.1956670726051235,wt% (not % of feed)

@@ -1,0 +1,15 @@
+item,value
+wash_flow_kg_h,346562.7304882109
+wash_scale_factor,1.0396881914646328
+acid_scale_factor,0.997169790644284
+feed_wash_flow_entered_kg_h,333333.3333333333
+target_soluble_loss_residual_kg_h,-3.6950723369955085e-08
+inner_recycle_scaled_residual,6.671841785446184e-12
+energy_balance_status,closed
+energy_balance_error_kw,0.0
+overall_mass_balance_error_kg_h,3.4924596548080444e-10
+water_feed_external_kg_h,350124.050931662
+water_reaction_consumed_kg_h,56893.54061008449
+water_product_kg_h,293230.5103222893
+water_evaporated_kg_h,40727.265001610205
+water_balance_error_kg_h,7.118214853107929e-07

@@ -1,0 +1,12 @@
+category,item,basis,duty_kw,duty_mw,sign_convention
+sensible,Phosphate rock,"201,250 kg/h x 0.90 kJ/(kg K) x (75.0-25.0) K",2515.625,2.515625,positive = heat required by cold feed
+sensible,Sulfuric acid (98 wt%),"178,066 kg/h x 1.40 kJ/(kg K) x (75.0-25.0) K",3462.3948755774227,3.4623948755774228,positive = heat required by cold feed
+sensible,Wash water,"346,563 kg/h x 4.18 kJ/(kg K) x (75.0-25.0) K",20119.891853343357,20.119891853343358,positive = heat required by cold feed
+reaction,R1-R5 reaction heat at 298.15 K,sum(-dHr_i * extent_i),49965.40484165058,49.96540484165058,positive = heat released
+dilution,H3PO4 solution heat + H2SO4 dilution heat,user-configurable lumped 298.15 K heats,2390.2796841416634,2.3902796841416634,positive = heat released
+cooling,Slurry sensible cooling (reactor -> flash T),75.0 -> 75.0 C,0.0,0.0,positive = heat released
+extra,Extra heat input (user),energy.extra_heat_kw,0.0,0.0,positive = heat input
+loss,Heat loss (user),energy.heat_loss_kw,0.0,0.0,positive = heat lost
+summary,Net heat available for flash evaporation,reaction + dilution + extra - sensible - loss - slurry cooling,26257.772796871468,26.257772796871468,positive = available
+summary,Flash evaporation duty,"40,727.3 kg/h x 2321.00 kJ/kg / 3600",26257.772796871468,26.257772796871468,positive = duty
+summary,Flash energy-balance error,closed,0.0,0.0,residual

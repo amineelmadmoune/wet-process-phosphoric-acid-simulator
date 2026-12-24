@@ -1,0 +1,25 @@
+model,category,key,kpi,unit,value,reference,reference_note,delta_vs_reference,tolerance,status
+dihydrate simulator,Feed,rock_consumption_t_d,Phosphate rock feed,t/d,4830.0,4830.0,"4,830 t/d; 78% fluorapatite / 13% calcite / 9% silica.",0.0,5.0,PASS
+dihydrate simulator,Feed,p2o5_feed_t_d,P2O5 in rock feed (calculated from minerals),t/d,1590.5910627801286,,Guide quotes 33 wt% P2O5 (rounded); normative 78/13/9 mineral composition gives 32.93 wt%.,,,INFO
+dihydrate simulator,Feed,sulfuric_acid_solution_t_d,Sulfuric acid feed (98 wt%),t/d,4273.584532141275,4285.7,"Derived 4,285.7 t/d from 2.80 t pure H2SO4/t P2O5 at 98 wt%; target 2.5% sulfate excess.",-12.115467858724514,128.571,PASS
+dihydrate simulator,Feed,sulfuric_acid_pure_t_d,Pure H2SO4 feed (100% basis),t/d,4188.112841498451,4200.0,"2.80 t H2SO4/t P2O5 x 1,500 t/d.",-11.887158501548583,126.0,PASS
+dihydrate simulator,Feed,actual_sulfate_excess_pct,"Sulfate excess (actual, after CaF2 credit)",%,2.5,2.5,2.5% above net stoichiometric demand.,0.0,0.05,PASS
+dihydrate simulator,Product,p2o5_product_t_d,P2O5 in filter acid,t/d,1497.2233673844091,1500.0,"Guide states ~1,500 t/d P2O5.",-2.77663261559087,30.0,PASS
+dihydrate simulator,Product,filter_acid_flow_t_d,Filter acid mass flow,t/d,5221.697848398208,5281.7,"Derived 1,500 / 0.284 = 5,281.7 t/d; feed temperatures/pressure unpublished.",-60.00215160179141,211.268,PASS
+dihydrate simulator,Product,filter_acid_p2o5_wt_pct,Filter acid strength (P2O5 basis),wt%,28.673113819553773,28.4,Guide states 28.4 wt% P2O5 filter acid.,0.27311381955377456,0.6,PASS
+dihydrate simulator,Product,filter_acid_h3po4_wt_pct,Filter acid as H3PO4,wt%,39.59047947398903,39.21,Equivalent 28.4 wt% P2O5 x (97.994/71.0) = 39.21 wt% H3PO4; not an independent guide number.,0.38047947398902693,0.8,PASS
+dihydrate simulator,Recovery,p2o5_recovery_pct,P2O5 recovery,%,94.12999999933822,94.2,Guide states 94.2%; displayed flows give 94.11% and the PAR loss formula gives 94.13%.,-0.07000000066177847,0.15,PASS
+dihydrate simulator,Losses,unattacked_loss_pct_feed,Unattacked P2O5 loss,% of feed,1.0000000000000038,1.0,1.0% of feed P2O5 (1 - attack efficiency).,3.774758283725532e-15,0.05,PASS
+dihydrate simulator,Losses,cocrystallized_loss_pct_attacked,Co-crystallized P2O5 loss,% of attacked,3.0,3.0,3.0% of attacked P2O5 (2.97% of feed at X = 0.99).,0.0,0.05,PASS
+dihydrate simulator,Losses,water_soluble_loss_pct_feed,Water-soluble P2O5 loss,% of feed,1.899999999944246,1.9,1.9% of feed P2O5 left in washed cake liquor.,-5.5753845984440886e-11,0.02,PASS
+dihydrate simulator,Gypsum,gypsum_factor_t_per_t_p2o5,Dry gypsum factor,t/t P2O5,4.790768935428573,4.79,4.79 t dry gypsum per t P2O5 product.,0.0007689354285727035,0.07,PASS
+dihydrate simulator,Gypsum,dry_gypsum_t_d,Dry gypsum production (at model product rate),t/d,7172.851197862989,7185.0,"Derived 4.79 x 1,500 = 7,185 t/d; the public figure is a rounded factor, not a daily rate.",-12.148802137011444,215.54999999999998,PASS
+dihydrate simulator,Reactor,slurry_solids_content_wt_pct,Slurry solids at filtration,wt%,48.339751163919715,48.0,"Guide specifies 48 wt% slurry solids; not enforced, reported as a check.",0.3397511639197148,1.5,PASS
+dihydrate simulator,Reactor,slurry_holdup_t,Slurry holdup at 6 h residence,t,4038.51748884879,,Computed from slurry mass flow x 6 h; guide states 6 h residence.,,,INFO
+dihydrate simulator,Energy,water_evaporated_t_d,Flash water evaporation,t/d,977.4543600386448,950.4,Reference 11.0 kg/s = 950.4 t/d; derived from flash energy balance.,27.05436003864486,95.04,PASS
+dihydrate simulator,Energy,flash_cooling_duty_mw,Flash cooling duty,MW,26.257772796871468,25.6,Guide reports 25.6 MW flash cooling; calculated from latent heat and evaporation.,0.6577727968714662,3.072,PASS
+dihydrate simulator,Energy,reaction_heat_mw,Reaction heat release,MW,49.96540484165058,50.0,Guide reports 50.0 MW; formation-enthalpy network gives ~50.0 MW with SiO2/CaF2/CaCO3 reactions at 298 K.,-0.0345951583494184,1.5,PASS
+dihydrate simulator,Energy,net_heat_available_mw,"Net heat after sensible heating, dilution and losses",MW,26.257772796871468,26.8,Guide's 50.0 - 1.1 + 3.5 - 25.6 = 26.8 MW unexplained term; here it is explained by feed sensible heat.,-0.5422272031285331,5.36,PASS
+dihydrate simulator,Filtration,filter_area_m2,Filter area (Ruth sizing),m2,226.93526665030714,230.8,"Derived 1,500 / 6.5 = 230.8 m2; guide rounds to 230 m2.",-3.8647333496928695,34.62,PASS
+dihydrate simulator,Filtration,filter_p2o5_flux_t_m2_day,Filtration P2O5 flux,t/(m2 d),6.597579078317233,6.5,"Guide states ~6.5 t P2O5/(m2 d); Ruth parameters alpha, Rm, viscosity are inputs.",0.09757907831723323,0.975,PASS
+dihydrate simulator,Gypsum,gypsum_cake_moisture_wt_pct,Final cake moisture (liquor mass fraction),wt%,28.571428571428573,,Model input cake liquor ratio 0.40 kg/kg dry solids gives 28.6 wt%; guide does not publish cake moisture.,,,INFO

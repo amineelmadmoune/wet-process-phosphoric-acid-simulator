@@ -1,0 +1,13 @@
+stage,component,liquid_mass_fraction,note
+1,h2so4,0.006958082490188737,Ideal stage: mixed liquid on both outlets of the stage
+1,water,0.8443422710561677,Ideal stage: mixed liquid on both outlets of the stage
+1,h3po4,0.1436601861800279,Ideal stage: mixed liquid on both outlets of the stage
+1,hf,0.00503946027361576,Ideal stage: mixed liquid on both outlets of the stage
+2,h2so4,0.00237003078699497,Ideal stage: mixed liquid on both outlets of the stage
+2,water,0.946980563919616,Ideal stage: mixed liquid on both outlets of the stage
+2,h3po4,0.04893288698318666,Ideal stage: mixed liquid on both outlets of the stage
+2,hf,0.0017165183102023668,Ideal stage: mixed liquid on both outlets of the stage
+3,h2so4,0.0006470455113121764,Ideal stage: mixed liquid on both outlets of the stage
+3,water,0.9855250875573592,Ideal stage: mixed liquid on both outlets of the stage
+3,h3po4,0.013359237800518977,Ideal stage: mixed liquid on both outlets of the stage
+3,hf,0.00046862913080966684,Ideal stage: mixed liquid on both outlets of the stage

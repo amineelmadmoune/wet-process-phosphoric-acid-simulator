@@ -1,0 +1,4 @@
+feed,kind,entered_t_d,scaled_t_d,temperature_c,pressure_bar,phase,cp_kj_kg_k,composition_wt_pct
+Phosphate rock,rock,4830.0,4830.0,25.0,1.01325,solid,0.9,"fluorapatite 78%, calcite 13%, silica 9%"
+Sulfuric acid (98 wt%),sulfuric_acid,4285.714,4273.584532141275,25.0,1.01325,liquid,1.4,"h2so4 98%, water 2%"
+Wash water,wash_water,8000.0,8317.505531717063,25.0,1.01325,liquid,4.18,water 100%

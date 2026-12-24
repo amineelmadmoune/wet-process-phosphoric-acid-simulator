@@ -1,0 +1,5 @@
+unit,description,inlet_streams,outlet_streams,in_kg_h,out_kg_h,error_kg_h,error_pct,status
+"Attack, digestion & flash cooler",Integrated PAR-style reactor + flash; wash filtrate recycled internally.,"Phosphate rock, Sulfuric acid (98 wt%), wash_recycle","reactor_slurry, offgas",725878.7526607641,725878.7526607645,3.4924596548080444e-10,4.811354020221926e-14,CLOSED
+Filtration,Bulk filtrate leaves as product acid; dry solids retain cake liquor L.,reactor_slurry,"product_acid, cake_to_wash",673086.248141465,673086.248141465,0.0,0.0,CLOSED
+Countercurrent washing,3 ideal stage(s); wash filtrate recycles to attack.,"cake_to_wash, Wash water","wash_recycle, gypsum_cake",802078.2349464172,802078.2349464173,1.1641532182693481e-10,1.4514210304523715e-14,CLOSED
+Overall plant boundary,External feeds vs product acid + final gypsum cake + off-gas.,"Phosphate rock, Sulfuric acid (98 wt%), Wash water","product_acid, gypsum_cake, offgas",725878.7526607641,725878.7526607645,3.4924596548080444e-10,4.811354020221926e-14,CLOSED

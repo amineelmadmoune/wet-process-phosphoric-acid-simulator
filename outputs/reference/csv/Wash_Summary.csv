@@ -1,0 +1,18 @@
+item,value,units,note
+wash mode,target_soluble_loss,,Wash flow is solved by Brent's method to meet the target water-soluble P2O5 loss; the entered wash feed flow is only a scaling/initial value in this mode.
+wash stages configured,3,-,Ideal countercurrent stages
+stage efficiency input,1.0,-,1.0 = exact ideal stages; <1 = N_eff = eta*N shortcut
+effective stages,3.0,-,
+retained cake liquor L,130147.28698805894,kg/h,r x dry solids
+wash liquid flow W,346562.7304882109,kg/h,fresh wash water + any dissolved wash-feed species
+wash ratio R = W/L,2.662850210008666,-,
+ideal solute remaining fraction f,0.033743561527957766,-,"f = (R-1)/(R^(N+1)-1), continuous limit 1/(N+1) at R = 1"
+wash water flow,8317.505531717063,t/d,
+wash recycle flow,346562.730488211,kg/h,internal recycle to attack
+recycle H3PO4,49787.266384995215,kg/h,
+recycle P2O5 equivalent,36058.061806483456,kg P2O5/h,
+water-soluble P2O5 in final cake,1259.2179246639844,kg/h,
+water-soluble P2O5 loss,1.899999999944246,% of feed,
+target soluble loss,0.019,fraction of feed,
+target solve residual,-3.6950723369955085e-08,kg/h,
+recycle fixed-point scaled residual,6.671841785446184e-12,-,

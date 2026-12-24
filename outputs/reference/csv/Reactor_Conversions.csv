@@ -1,0 +1,5 @@
+reactant,reaction,fed_kmol_h,reacted_kmol_h,residual_kmol_h,fed_kg_h,residual_kg_h,conversion_fraction,limiting_reactant
+fluorapatite,R1,311.27447810122703,308.16173332021475,3.1127447810122817,156975.0,1569.7500000000057,0.99,Fluorapatite (extent fixed by attack_efficiency)
+calcite,R2,261.4001958315848,261.4001958315848,0.0,26162.5,0.0,1.0,Calcite (extent fixed by calcite_conversion)
+silica,R3,301.457983123346,5.392830333103759,296.0651527902423,18112.5,17788.482575096128,0.017889160795244895,Gas-destined fluorine (SiF4 target) and reactive silica availability
+h2so4,R1/R2/R4,1779.3529420130326,1735.9540897688125,43.39885224422005,174504.70172910215,4256.212237295149,0.9756097560975611,Fluorapatite (extent fixed by attack_efficiency)
