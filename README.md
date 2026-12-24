@@ -178,3 +178,40 @@ These are kept visible by the model and discussed in detail in the report and do
 - [`docs/MODEL_EQUATIONS.md`](docs/MODEL_EQUATIONS.md) – equations for reactions, acid sizing, losses, flash energy, Ruth filtration, countercurrent washing and balances.
 - [`docs/DATA_PROVENANCE.md`](docs/DATA_PROVENANCE.md) – source and values of atomic weights, MWs, formation enthalpies, reference targets and assumed inputs.
 - [`docs/ASSUMPTIONS_AND_LIMITATIONS.md`](docs/ASSUMPTIONS_AND_LIMITATIONS.md) – full assumption register and limitations, including what would be needed for a plant-grade model.
+
+
+Project Scope
+
+The current model focuses exclusively on the dihydrate production route, covering phosphate rock attack, digestion, flash cooling, gypsum filtration and washing.
+
+It is an engineering research prototype based on an illustrative public reference case, not an industrially validated plant model.
+
+Collaboration
+
+Contributions and scientific feedback are welcome.
+
+I am particularly interested in connecting with:
+
+Chemical and Process Engineers.
+
+Phosphoric Acid Industry Professionals.
+
+Researchers in Chemical Engineering.
+
+Python and Scientific Computing Developers.
+
+Specialists in Process Modelling and Optimization.
+
+Whether you are interested in improving the mathematical models, validating process assumptions, extending the simulation framework or contributing to the Python code, your input is welcome.
+
+Feel free to open an Issue, start a Discussion or submit a Pull Request.
+
+Author
+
+Mohamed Amine EL MADMOUNE
+
+Chemical Engineering · Process Modelling · Scientific Computing · Python
+
+LinkedIn
+
+Building transparent, reproducible and collaborative tools for chemical process engineering.
