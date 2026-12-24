@@ -180,38 +180,40 @@ These are kept visible by the model and discussed in detail in the report and do
 - [`docs/ASSUMPTIONS_AND_LIMITATIONS.md`](docs/ASSUMPTIONS_AND_LIMITATIONS.md) – full assumption register and limitations, including what would be needed for a plant-grade model.
 
 
-Project Scope
+Collaboration and Future Development
 
-The current model focuses exclusively on the dihydrate production route, covering phosphate rock attack, digestion, flash cooling, gypsum filtration and washing.
+Contributions, technical feedback, and scientific collaboration are welcome.
 
-It is an engineering research prototype based on an illustrative public reference case, not an industrially validated plant model.
+Areas of potential development include:
 
-Collaboration
+Advanced thermodynamic and electrolyte models.
 
-Contributions and scientific feedback are welcome.
+More detailed reaction and crystallization kinetics.
 
-I am particularly interested in connecting with:
+Improved gypsum filtration and washing models.
 
-Chemical and Process Engineers.
+Process optimization and sensitivity analysis.
 
-Phosphoric Acid Industry Professionals.
+Industrial data integration and model validation.
 
-Researchers in Chemical Engineering.
+Integration with process simulation and scientific computing tools.
 
-Python and Scientific Computing Developers.
+Chemical engineers, process engineers, researchers, and Python developers interested in process modelling and optimization are particularly welcome.
 
-Specialists in Process Modelling and Optimization.
-
-Whether you are interested in improving the mathematical models, validating process assumptions, extending the simulation framework or contributing to the Python code, your input is welcome.
-
-Feel free to open an Issue, start a Discussion or submit a Pull Request.
+Feel free to contribute through GitHub Issues, Discussions, or Pull Requests.
 
 Author
 
 Mohamed Amine EL MADMOUNE
 
-Chemical Engineering · Process Modelling · Scientific Computing · Python
+Chemical Engineering | Analytical Sciences | Chemometrics | Process Modelling | Data Science
 
-LinkedIn
+Interested in the intersection of chemical engineering, scientific computing, machine learning, and industrial process optimization.
 
-Building transparent, reproducible and collaborative tools for chemical process engineering.
+Connect with me:
+
+LinkedIn – Mohamed Amine EL MADMOUNE
+
+GitHub – aminezs77
+
+Building transparent, reproducible, and collaborative tools for chemical process engineering.
