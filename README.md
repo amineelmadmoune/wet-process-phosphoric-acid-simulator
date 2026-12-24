@@ -190,6 +190,6 @@ Interested in chemical engineering, scientific computing,
 machine learning, and industrial process optimization.
 
 **Connect with me:**
-
-- [LinkedIn](YOUR_CONFIRMED_LINKEDIN_URL)
-- [GitHub](https://github.com/aminezs77)
+- mohammedamine.elmadmoune@um6p.ma
+- [LinkedIn](https://www.linkedin.com/in/mohamed-amine-el-madmoune-15413223b/)
+- [GitHub](https://github.com/amineelmadmoune)
